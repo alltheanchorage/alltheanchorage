@@ -1,5 +1,5 @@
 ---
-title: Alaskan Adventurer Says Does It "For The GPX Track"
+title: Alaskan Adventurer Says She Does It "For The GPX Track"
 date: 2026-10-31
 category: Travel
 author: Dr. Bell Uga
