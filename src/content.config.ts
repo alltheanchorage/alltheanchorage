@@ -55,6 +55,9 @@ const articles = defineCollection({
 			// home page with the title shown below it as the caption, no category,
 			// and a blue frame. The article page is centered to match.
 			cartoon: z.boolean().default(false),
+			// Set true to show only the article text on its page: no category,
+			// headline, byline, date, or image. Listings still show the headline.
+			bare: z.boolean().default(false),
 		}),
 });
 

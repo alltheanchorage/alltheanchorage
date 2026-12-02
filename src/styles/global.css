@@ -881,6 +881,11 @@ img {
 	font-style: italic;
 }
 
+/* With no header above it, the text needs the header's top spacing. */
+.article-page.bare .article-body {
+	padding-top: 3rem;
+}
+
 .article-body {
 	max-width: 700px;
 	font-size: 1.125rem;

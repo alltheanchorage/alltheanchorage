@@ -12,9 +12,10 @@ interface Props {
 }
 
 const { article } = Astro.props;
-const { title, date, image, imageAlt, excerpt, author, category, advice, cartoon } = article.data;
+const { title, date, image, imageAlt, excerpt, author, category, advice, cartoon, bare } = article.data;
 const href = url(`/articles/${article.id}/`);
-const excerptText = makeExcerpt(article.body, excerpt);
+// Bare articles are only their text, so a preview would give the joke away.
+const excerptText = bare ? '' : makeExcerpt(article.body, excerpt);
 ---
 
 <li class:list={['article-card', { 'has-image': !!image, advice }]}>

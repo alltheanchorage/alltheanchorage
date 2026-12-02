@@ -18,15 +18,15 @@ export async function getStaticPaths() {
 }
 
 const { article } = Astro.props;
-const { title, date, image, imageAlt, imageCaption, author, excerpt, category, advice, guest, cartoon } = article.data;
+const { title, date, image, imageAlt, imageCaption, author, excerpt, category, advice, guest, cartoon, bare } = article.data;
 const { Content } = await render(article);
 const photo = author ? authorPhoto(author) : undefined;
 
 ---
 
 <Layout title={headlineText(article)} description={excerpt}>
-	<article class:list={['container', 'article-page', { advice, cartoon }]}>
-		<header class:list={['article-header', { 'cartoon-header': cartoon }]}>
+	<article class:list={['container', 'article-page', { advice, cartoon, bare }]}>
+		<header class:list={['article-header', { 'cartoon-header': cartoon }]} hidden={bare}>
 			{
 				cartoon && image && (
 					<Image class="cartoon-image" src={image} alt={imageAlt ?? title} width={1200} loading="eager" />
@@ -60,7 +60,7 @@ const photo = author ? authorPhoto(author) : undefined;
 			}
 		</header>
 		{
-			!cartoon && image && (
+			!cartoon && !bare && image && (
 				<figure class="article-figure">
 					<Image src={image} alt={imageAlt ?? title} width={1200} />
 					{imageCaption && <figcaption>{imageCaption}</figcaption>}

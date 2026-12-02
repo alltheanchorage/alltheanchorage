@@ -7,6 +7,7 @@ imageAlt: "Daenerys Targaryen standing next to baby dragon with Dan Sullivan's f
 imageCaption: "Senator Dan Sullivan even adopted a baby dragon to make the name change more convincing."
 author: Mooooose
 main: true
+order: 999
 ---
 
 In a last-ditch effort to differentiate himself from the Petersburg challenger of the same name in the August primary, Senator Dan Sullivan has changed his name to Daenerys. “I didn’t want to do it, but my team didn’t think there was any other alternative,” said the sitting senator during an interview. “I don’t think a middle initial is enough for voters to tell us apart on the ballot, and the Alaska Supreme Court rejected adding the word ‘incumbent’ next to my name, so changing my name to Daenerys was really the only option.”

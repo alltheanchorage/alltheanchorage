@@ -7,6 +7,8 @@ export function makeExcerpt(body: string | undefined, explicit: string | undefin
 		.replace(/!\[[^\]]*\]\([^)]*\)/g, '')
 		.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
 		.replace(/[#>*_`~]/g, '')
+		// Markdown escapes, e.g. "1\)" written to keep "1)" from becoming a list.
+		.replace(/\\(.)/g, '$1')
 		.replace(/\s+/g, ' ')
 		.trim();
 
