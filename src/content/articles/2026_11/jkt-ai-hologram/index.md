@@ -12,7 +12,7 @@ main: true
 
 Ask yourself, have you ever shaken hands with the incoming governor?
 
-Have you ever seen him pick up a microphone at a campaign rally? Have you ever seen him lift weights at The YMCA? Has he ever interacted with the physical world in any way?
+Have you ever seen him pick up a microphone at a campaign rally? Have you ever seen him lift weights at the YMCA? Has he ever interacted with the physical world in any way?
 
 If your answers to those questions are no, no, no, and no, and you’re beginning to feel the onset of vertigo, this story will help get you back on solid ground.
 
