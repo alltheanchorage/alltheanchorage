@@ -6,7 +6,7 @@ author: Celia Lion
 image: ./cover.png
 imageAlt: A red, upside-down beanie overflowing with love letters.
 imageCaption: And though I'm nobody's poet, I thought it wasn't half bad.
-order: 9
+order: 6
 guest: true
 advice: true
 ---

@@ -5,7 +5,7 @@ category: Politics
 author: Mooooose
 image: ./cover.png
 imageAlt: Dan Sullivan stressing over a test that is in front of him.
-imageCaption: It's 50/50.
+imageCaption: It was 50/50.
 order: 9
 ---
 
