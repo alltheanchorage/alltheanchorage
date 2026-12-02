@@ -5,7 +5,7 @@ category: Transportation
 author: Steve Marten
 image: ./cover.png
 imageAlt: A car driving down a snow-covered street, leaving behind a signature that reads "Jon" in the snow.
-imageCaption: Let loose your inner artistry.
+imageCaption: Gambell Street is your canvas.
 order: 7
 ---
 
